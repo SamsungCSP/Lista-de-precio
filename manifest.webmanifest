@@ -1,7 +1,7 @@
 {
-  "name": "Lista de Precios Samsung CSP Córdoba",
-  "short_name": "Precios CSP",
-  "description": "Lista de precios de reparaciones y repuestos por modelo: gremio, empresa y público.",
+  "name": "Lista de Precio Mayorista · Samsung CSP Córdoba",
+  "short_name": "Mayorista CSP",
+  "description": "Lista de precios de reparaciones y repuestos por modelo: repuesto, empresa y público.",
   "lang": "es-AR",
   "start_url": "./",
   "scope": "./",
